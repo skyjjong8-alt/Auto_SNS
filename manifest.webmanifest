@@ -1,0 +1,17 @@
+{
+  "name": "SNS 자동 포스팅",
+  "short_name": "SNS포스팅",
+  "description": "사진을 넣으면 AI가 블로그·인스타그램 글을 써 주고 인스타그램에 바로 게시",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
